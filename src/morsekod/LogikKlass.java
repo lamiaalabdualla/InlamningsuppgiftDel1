@@ -82,7 +82,7 @@ public String englishToMorse(String text) {
 
 public String morseToEnglish(String text) {
     String result = "";
-    String[] letters = text.split(" ");  // نفصل كل رمز مورسي بمسافة
+    String[] letters = text.split(" ");
     for (int i = 0; i < letters.length; i++) {
         String letter = letters[i];
         String code = morseToEnglishMap.get(letter);
