@@ -2,7 +2,6 @@ package morsekod;
 
 
 import org.junit.Test;
-
 import static org.junit.Assert.assertEquals;
 
 public class TestKlass {
@@ -15,7 +14,7 @@ public class TestKlass {
     @Test
     public void testALetterFromMorseToEnglish() {
         LogikKlass logic = new LogikKlass();
-        String result = logic.englishToMorse(".-");
+        String result = logic.morseToEnglish(".-");
         assertEquals("A", result);
     }
 
@@ -39,7 +38,7 @@ public class TestKlass {
         String lowerCaseInput = "hej";
         String resultUpper =logic.englishToMorse(upperCaseInput);
         String resultLower = logic.englishToMorse(lowerCaseInput);
-        assertEquals(resultUpper, resultLower,"Morse code should be the same");
+        assertEquals("Morse code should be the same", resultUpper, resultLower);
 
     }
 

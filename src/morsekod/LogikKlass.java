@@ -67,30 +67,28 @@ public class LogikKlass {
     }
 
 
-public String englishToMorse(String text) {
-    String result = "";
-    text = text.toUpperCase();
-    for (int i = 0; i < text.length(); i++) {
-        String letter = "" + text.charAt(i);
-        String code = englishToMorseMap.get(letter);
-        if (code != null) {
-            result = result + code + " ";
+    public String englishToMorse(String text) {
+        String result = "";
+        text = text.toUpperCase();
+        for (int i = 0; i < text.length(); i++) {
+            String letter = "" + text.charAt(i);
+            result = result + englishToMorseMap.get(letter) + " ";
         }
+        return result.trim();
     }
-    return result;
-}
 
-public String morseToEnglish(String text) {
+    public String morseToEnglish(String text) {
     String result = "";
     String[] letters = text.split(" ");
     for (int i = 0; i < letters.length; i++) {
         String letter = letters[i];
-        String code = morseToEnglishMap.get(letter);
-        if (code != null) {
-            result = result + code;
-        }
+        result = result + morseToEnglishMap.get(letter);
+//        String code = morseToEnglishMap.get(letter);
+//        if (code != null) {
+//            result = result + code;
+//        }
     }
-    return result;
+    return result.trim();
 }
 
 }
